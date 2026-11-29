@@ -1,0 +1,6 @@
+observations:
+- when n = 0 the quadratic = b => b has to be a positive prime
+- when n = b the result is obviously not prime => maximum of b consecutive primes => stop checking when b <= current MaxPrimeCount
+
+implementation:
+- loop through possible b from 1000 downwards
