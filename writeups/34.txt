@@ -1,0 +1,2 @@
+9! * 7 = 2,540,160 => fair upper limit
+precomputed factorials + bruteforce
