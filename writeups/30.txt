@@ -1,0 +1,2 @@
+6 * 9^5 = 354294 so that works as an upper bound
+bruteforced the rest
