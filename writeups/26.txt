@@ -1,0 +1,1 @@
+used long division + checked for repeating remainders to extract only repeating part
