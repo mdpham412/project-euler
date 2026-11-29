@@ -1,0 +1,6 @@
+- four possible scenarios for the fraction:
++ (10a + i)/(10b + i)
++ (10a + i)/(10i + b)
++ (10i + a)/(10b + i)
++ (10i + a)/(10i + b)
+- all but one scenario can be eliminated
