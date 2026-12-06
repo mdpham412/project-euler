@@ -1,0 +1,1 @@
+loop through all words and check if sum is triangle
