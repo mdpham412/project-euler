@@ -1,0 +1,1 @@
+get base 2 and base 10 representations as a string and then compare with reverse of string
