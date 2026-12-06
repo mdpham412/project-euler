@@ -1,0 +1,2 @@
+- prime sieve for fast primality checking
+- convert num to string for to get subnumbers easier
