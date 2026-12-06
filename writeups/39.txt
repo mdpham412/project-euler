@@ -1,0 +1,5 @@
+important facts:
+- hypot is largest side => hypot > p / 3
+- a + b > c for all sides => hypot < p / 2
+- if a is considered the larger of the two side edges then reversed permutations are eliminated
+=> loop through all hypots, and a then check
